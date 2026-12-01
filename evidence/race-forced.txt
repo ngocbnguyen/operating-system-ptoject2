@@ -1,0 +1,7 @@
+1 W0 READ temporary=0
+2 W0 ADD temporary=1
+3 W1 READ temporary=0
+4 W1 ADD temporary=1
+5 W1 WRITE temporary=1
+6 W0 WRITE temporary=1
+7 MAIN final counter=1

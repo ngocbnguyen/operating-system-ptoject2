@@ -1,0 +1,5 @@
+Tools:
+ChapGPT were used for conceptual explanations or debugging support only when their use is disclosed in the report. I'm responsible for correctness and must be able to explain every submitted line and design decision. I reviewed the project requirements, compiled and ran the
+program, checked the generated traces and metrics, and am responsible for
+understanding and writing the submitted code and design decisions.
+

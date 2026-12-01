@@ -1,0 +1,4 @@
+Intentional mutation before repair
+// Intentional mutation: omit empty.release().
+Restored production line
+if (semaphoreMode) empty.release();

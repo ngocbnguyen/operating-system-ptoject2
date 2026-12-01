@@ -1,0 +1,4 @@
+Intentional mutation before repair
+job.payload() * job.units() + job.id() + 1
+Restored production line
+job.payload() * job.units() + job.id()

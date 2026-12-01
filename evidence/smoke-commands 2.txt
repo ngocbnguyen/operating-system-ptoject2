@@ -1,0 +1,4 @@
+From the project root, commands actually used:
+make JAVAC='java -m jdk.compiler/com.sun.tools.javac.Main'
+java -cp build Smoke
+See smoke-output.txt for actual output.
